@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="6" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T12:23:20 IST" name="Ecommerce Test Suite" finished-at="2025-09-08T12:28:05 IST" duration-ms="284959">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T12:23:20 IST" name="Ecommerce Test Cases" finished-at="2025-09-08T12:28:05 IST" duration-ms="284959">
+      <class name="Tests.TC_004_LogoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_004_LogoutTest@3cd3e762]" started-at="2025-09-08T12:23:53 IST" name="setUp" finished-at="2025-09-08T12:23:55 IST" duration-ms="2327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LogoutTest()[pri:0, instance:Tests.TC_004_LogoutTest@3cd3e762]" started-at="2025-09-08T12:23:55 IST" name="LogoutTest" finished-at="2025-09-08T12:24:02 IST" duration-ms="6127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_004_LogoutTest@3cd3e762]" started-at="2025-09-08T12:24:02 IST" name="tearDown" finished-at="2025-09-08T12:24:02 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_004_LogoutTest -->
+      <class name="Tests.TC_001_RegisterUserTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_001_RegisterUserTest@77c2494c]" started-at="2025-09-08T12:23:20 IST" name="setUp" finished-at="2025-09-08T12:23:23 IST" duration-ms="2986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="registerUserTest()[pri:0, instance:Tests.TC_001_RegisterUserTest@77c2494c]" started-at="2025-09-08T12:23:23 IST" name="registerUserTest" finished-at="2025-09-08T12:23:39 IST" duration-ms="16543" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//h2//b[contains(text(),'Enter Account Information')]"}
+  (Session info: chrome=139.0.7258.157)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f851df72b4c9d406e8523982dd21689f, findElement {value=//h2//b[contains(text(),'Enter Account Information')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.157, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\code\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60643}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60643/devtoo..., se:cdpVersion: 139.0.7258.157, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f851df72b4c9d406e8523982dd21689f]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//h2//b[contains(text(),'Enter Account Information')]"}
+  (Session info: chrome=139.0.7258.157)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f851df72b4c9d406e8523982dd21689f, findElement {value=//h2//b[contains(text(),'Enter Account Information')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.157, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\code\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60643}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60643/devtoo..., se:cdpVersion: 139.0.7258.157, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f851df72b4c9d406e8523982dd21689f
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy12.isDisplayed(Unknown Source)
+at Pages.AccountCreationPage.isAccountInfoVisible(AccountCreationPage.java:75)
+at Tests.TC_001_RegisterUserTest.registerUserTest(TC_001_RegisterUserTest.java:34)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerUserTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_001_RegisterUserTest@77c2494c]" started-at="2025-09-08T12:23:39 IST" name="tearDown" finished-at="2025-09-08T12:23:40 IST" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_001_RegisterUserTest -->
+      <class name="Tests.TC_002_LoginUserValidCredentials">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_002_LoginUserValidCredentials@179ece50]" started-at="2025-09-08T12:23:40 IST" name="setUp" finished-at="2025-09-08T12:23:42 IST" duration-ms="2035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginUserTest()[pri:0, instance:Tests.TC_002_LoginUserValidCredentials@179ece50]" started-at="2025-09-08T12:23:42 IST" name="loginUserTest" finished-at="2025-09-08T12:23:47 IST" duration-ms="5305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUserTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_002_LoginUserValidCredentials@179ece50]" started-at="2025-09-08T12:23:47 IST" name="tearDown" finished-at="2025-09-08T12:23:47 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_002_LoginUserValidCredentials -->
+      <class name="Tests.Tc_003_LoginInvalidUserTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.Tc_003_LoginInvalidUserTest@3b0090a4]" started-at="2025-09-08T12:23:47 IST" name="setUp" finished-at="2025-09-08T12:23:49 IST" duration-ms="1795" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginUserTest()[pri:0, instance:Tests.Tc_003_LoginInvalidUserTest@3b0090a4]" started-at="2025-09-08T12:23:49 IST" name="loginUserTest" finished-at="2025-09-08T12:23:53 IST" duration-ms="3656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUserTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.Tc_003_LoginInvalidUserTest@3b0090a4]" started-at="2025-09-08T12:23:53 IST" name="tearDown" finished-at="2025-09-08T12:23:53 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.Tc_003_LoginInvalidUserTest -->
+      <class name="Tests.TC_005_RegisterUserExistingEmailTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_005_RegisterUserExistingEmailTest@1fa121e2]" started-at="2025-09-08T12:24:02 IST" name="setUp" finished-at="2025-09-08T12:24:04 IST" duration-ms="2367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ExistingUser()[pri:0, instance:Tests.TC_005_RegisterUserExistingEmailTest@1fa121e2]" started-at="2025-09-08T12:24:04 IST" name="ExistingUser" finished-at="2025-09-08T12:27:06 IST" duration-ms="181871" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[java.util.concurrent.TimeoutException
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5b7915cad3270c24ef6bd25c20ca7e30, clickElement {id=f.E0B779727D7A67D95E0EB98E25A277F8.d.042342F46EEF361871E478E82C045385.e.11}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.157, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\code\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64201}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64201/devtoo..., se:cdpVersion: 139.0.7258.157, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5b7915cad3270c24ef6bd25c20ca7e30)] -> xpath: //a[@href='/login']]
+Session ID: 5b7915cad3270c24ef6bd25c20ca7e30]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
+Build info: version: '4.22.0', revision: 'c5f3146703*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5b7915cad3270c24ef6bd25c20ca7e30, clickElement {id=f.E0B779727D7A67D95E0EB98E25A277F8.d.042342F46EEF361871E478E82C045385.e.11}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.157, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\code\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64201}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64201/devtoo..., se:cdpVersion: 139.0.7258.157, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5b7915cad3270c24ef6bd25c20ca7e30)] -> xpath: //a[@href='/login']]
+Session ID: 5b7915cad3270c24ef6bd25c20ca7e30
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:399)
+at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:355)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy12.click(Unknown Source)
+at Pages.homePage.clickSignupLogin(homePage.java:27)
+at Tests.TC_005_RegisterUserExistingEmailTest.ExistingUser(TC_005_RegisterUserExistingEmailTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.util.concurrent.TimeoutException
+at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1960)
+at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2095)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:382)
+... 41 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ExistingUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_005_RegisterUserExistingEmailTest@1fa121e2]" started-at="2025-09-08T12:27:06 IST" name="tearDown" finished-at="2025-09-08T12:27:37 IST" duration-ms="31044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_005_RegisterUserExistingEmailTest -->
+      <class name="Tests.TC_006_contactusTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_006_contactusTest@7eac9008]" started-at="2025-09-08T12:27:37 IST" name="setUp" finished-at="2025-09-08T12:27:39 IST" duration-ms="2168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="contactUs()[pri:0, instance:Tests.TC_006_contactusTest@7eac9008]" started-at="2025-09-08T12:27:39 IST" name="contactUs" finished-at="2025-09-08T12:27:51 IST" duration-ms="11836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactUs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_006_contactusTest@7eac9008]" started-at="2025-09-08T12:27:51 IST" name="tearDown" finished-at="2025-09-08T12:27:51 IST" duration-ms="303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_006_contactusTest -->
+      <class name="Tests.TC_007_VerifyTestCase">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_007_VerifyTestCase@4116aac9]" started-at="2025-09-08T12:27:51 IST" name="setUp" finished-at="2025-09-08T12:27:53 IST" duration-ms="2038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyTestCase()[pri:0, instance:Tests.TC_007_VerifyTestCase@4116aac9]" started-at="2025-09-08T12:27:53 IST" name="verifyTestCase" finished-at="2025-09-08T12:27:58 IST" duration-ms="4657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTestCase -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_007_VerifyTestCase@4116aac9]" started-at="2025-09-08T12:27:58 IST" name="tearDown" finished-at="2025-09-08T12:27:58 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_007_VerifyTestCase -->
+      <class name="Tests.TC_008_Verify_PDP_Page">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.TC_008_Verify_PDP_Page@62ddbd7e]" started-at="2025-09-08T12:27:58 IST" name="setUp" finished-at="2025-09-08T12:28:00 IST" duration-ms="1941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="VerifyPDP()[pri:0, instance:Tests.TC_008_Verify_PDP_Page@62ddbd7e]" started-at="2025-09-08T12:28:00 IST" name="VerifyPDP" finished-at="2025-09-08T12:28:05 IST" duration-ms="4465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyPDP -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.TC_008_Verify_PDP_Page@62ddbd7e]" started-at="2025-09-08T12:28:05 IST" name="tearDown" finished-at="2025-09-08T12:28:05 IST" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Tests.TC_008_Verify_PDP_Page -->
+    </test> <!-- Ecommerce Test Cases -->
+  </suite> <!-- Ecommerce Test Suite -->
+</testng-results>

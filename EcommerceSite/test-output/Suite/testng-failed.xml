@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="TC_001_RegisterUserTest_Chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="Tests.TC_001_RegisterUserTest">
+        <methods>
+          <include name="registerUserTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Tests.TC_001_RegisterUserTest -->
+    </classes>
+  </test> <!-- TC_001_RegisterUserTest_Chrome(failed) -->
+</suite> <!-- Failed suite [Suite] -->
